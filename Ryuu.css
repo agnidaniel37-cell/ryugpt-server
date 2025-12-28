@@ -1,0 +1,36 @@
+:root { --accent: #ff0033; --bg: rgba(13, 13, 13, 0.85); }
+
+/* INI PERBAIKANNYA */
+#canvas-bg { 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    z-index: -1; /* Di belakang semua elemen */
+    pointer-events: none; /* Klik akan tembus ke elemen di bawahnya */
+}
+
+body, html { 
+    margin: 0; padding: 0; height: 100%; width: 100%; 
+    background: #000; overflow: hidden; 
+}
+
+/* Biar App bisa diklik */
+#app { 
+    position: relative; 
+    z-index: 10; 
+    display: none; 
+    flex-direction: column; 
+    height: 100vh; 
+    background: var(--bg); 
+}
+
+/* Sisanya tetep sama kaya sebelumnya */
+header { height: 60px; border-bottom: 1px solid #333; display: flex; justify-content: space-between; align-items: center; padding: 0 20px; color: var(--accent); }
+#chat-box { flex: 1; overflow-y: auto; display: flex; flex-direction: column; padding: 20px 0; }
+.msg { max-width: 800px; width: 90%; margin: 10px auto; color: #fff; }
+.user { align-self: flex-end; background: #2f2f2f; padding: 12px 20px; border-radius: 20px; }
+.ai { align-self: flex-start; border-left: 2px solid var(--accent); padding-left: 15px; }
+
+.input-area { padding: 20px; background: transparent; }
+.input-wrapper { max-width: 768px; margin: 0 auto; background: #2f2f2f; border-radius: 25px; display: flex; padding: 5px 15px; border: 1px solid #444; }
+.input-wrapper input { flex: 1; background: transparent; border: none; color: #fff; padding: 12px; outline: none; font
